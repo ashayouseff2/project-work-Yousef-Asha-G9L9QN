@@ -1,7 +1,6 @@
 ---
 name: Yousef Asha
 neptun: G9L9QN
-id: PENDING-COURSE-APPROVAL
 ---
 # Machine Learning-Based Predictive Vehicle Monitoring
 
@@ -41,4 +40,4 @@ After the data pipeline and model are tested, I would build a small dashboard th
 ## Additional information
 I plan to keep the implementation modular and maintain it in Git from the beginning. The first milestone will be a reproducible experiment using a dataset, not a live connection to a vehicle. If access to suitable sensors or a vehicle data interface becomes available, I may investigate it as an extension after the core results are stable.
 
-This is an independent project idea. According to the course workflow, independent ideas require the same idea to be pursued as a TDK entry and explicit approval from course staff before they can be accepted for the course. The project ID and supervisor therefore remain pending and are not being represented as assigned or approved.
+This is an independent project idea. The course workflow states that an independent idea can be considered only when the same idea is also pursued as a TDK entry and course staff explicitly approve it.

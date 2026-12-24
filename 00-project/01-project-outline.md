@@ -1,7 +1,6 @@
 ---
 name: Yousef Asha
 neptun: G9L9QN
-id: PENDING-COURSE-APPROVAL
 github: https://github.com/ashayouseff2/project-work-Yousef-Asha-G9L9QN
 github_project:
 ---
@@ -35,4 +34,4 @@ This project proposes a data-driven monitoring prototype that analyses selected 
 - Treating synthetic anomalies as proof of real-world fault-detection performance.
 
 ## Notes
-The first prototype should remain achievable with a documented dataset and a small number of signals. Model selection will follow an initial data inspection; the project should not assume that one algorithm is appropriate before the data characteristics are understood. If the selected dataset has no reliable fault labels, evaluation will clearly distinguish real labelled events from controlled synthetic anomalies. This outline is a proposal pending course approval; the project ID, supervisor, final data source, and exact monitoring scenario must be confirmed with course staff.
+The first prototype should remain achievable with a documented dataset and a small number of signals. Model selection will follow an initial data inspection; the project should not assume that one algorithm is appropriate before the data characteristics are understood. If the selected dataset has no reliable fault labels, evaluation will clearly distinguish real labelled events from controlled synthetic anomalies. The final data source and exact monitoring scenario will be refined during the project.
