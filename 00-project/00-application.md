@@ -6,7 +6,7 @@ id: PENDING-COURSE-APPROVAL
 # Machine Learning-Based Predictive Vehicle Monitoring
 
 ## My interpretation of the project
-I would like to build a monitoring application that analyses vehicle telemetry and highlights unusual behaviour that could indicate a developing technical problem. The system would use recorded or simulated sensor measurements, learn what normal operation looks like for the selected signals, and identify measurements or combinations of measurements that deserve attention. The goal is not to claim that software can diagnose every vehicle fault. It is to provide an early-warning aid that makes unusual patterns easier to notice and investigate.
+I would like to build a monitoring application that analyses vehicle telemetry and highlights unusual behaviour that could indicate a developing technical problem. The system would use recorded or simulated sensor measurements, learn what normal operation looks like for the selected signals, and identify measurements or combinations of measurements that deserve attention. The goal is not to claim that software can diagnose every possible vehicle fault. It is to provide an early-warning aid that makes unusual patterns easier to notice and investigate.
 
 For a manageable first version, I would focus on a small number of measurable signals, such as engine or component temperature, vehicle speed, and selected sensor values available in the chosen dataset. The application would prepare the data, apply an anomaly-detection method, assign an understandable warning level, and show the relevant measurements to the user. A physical vehicle connection would be an optional extension, not a requirement for the first working version.
 

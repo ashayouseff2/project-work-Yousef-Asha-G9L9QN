@@ -154,7 +154,7 @@ Priority: **Must** = required for the minimum viable prototype; **Should** = imp
 
 The initial interface will have a dataset-selection and validation view, an experiment configuration view, and a results dashboard. The dataset view will show the imported file, detected columns, and data-quality warnings. The experiment view will let the user select the configured signals, preprocessing options, baseline method, and anomaly-detection settings without exposing unnecessary machine-learning terminology.
 
-The results dashboard will show time-series charts with flagged observations or intervals. Selecting a warning will open a detail panel containing the measured values, the method that flagged it, the relevant threshold or anomaly score, and nearby observations. A comparison view will show baseline and model results on the same evaluation set. The interface will make clear that the result is an alert for further inspection, not a confirmed diagnosis.
+The results dashboard will show time-series charts with flagged observations or intervals. Selecting a warning will open a detail panel containing the measured values, timestamp, detection method, the relevant threshold or anomaly score, and nearby observations. A comparison view will show baseline and model results on the same evaluation set. The interface will make clear that the result is an alert for further inspection, not a confirmed diagnosis.
 
 ## 6. Non-functional requirements
 
@@ -200,7 +200,6 @@ The proposed prototype will use a Python data pipeline to load and validate tele
 | Testing | pytest | Supports tests for preprocessing, detector interfaces, and evaluation logic | Create deterministic test fixtures and fixed random seeds where possible. |
 
 ### Initial architecture sketch
-
 ```mermaid
 flowchart LR
   D[Recorded or simulated telemetry] --> V[Data validation]
@@ -214,7 +213,6 @@ flowchart LR
 ```
 
 ### Feasibility and technical risks
-
 | Risk / assumption | Validation planned for semester 2 | Fallback approach |
 | --- | --- | --- |
 | A usable dataset can be found with documented signals. | Inspect candidate datasets, licences, signal units, and labels before implementation. | Narrow the scenario or use a clearly identified simulated dataset for pipeline testing. |
