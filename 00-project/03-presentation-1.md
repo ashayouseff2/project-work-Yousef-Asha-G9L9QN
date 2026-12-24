@@ -9,8 +9,6 @@ project_outline: "[[00-project/01-project-outline]]"
 
 Author: Yousef Asha  
 Neptun: G9L9QN  
-Supervisor: To be confirmed  
-Project ID: Pending course approval  
 
 ---
 
